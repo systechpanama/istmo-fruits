@@ -1,0 +1,29 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: Arial, sans-serif; color: #17321f; background: #f6faf4; line-height: 1.6; }
+
+header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+  gap: 10px; padding: 15px 20px; background: #14532d; color: white; position: sticky; top: 0; }
+nav { display: flex; flex-wrap: wrap; gap: 15px; }
+nav a { color: white; text-decoration: none; }
+nav a:hover { color: #fde047; }
+
+section { padding: 50px 20px; max-width: 1000px; margin: auto; }
+h1 { font-size: 2.2rem; line-height: 1.2; margin-bottom: 15px; }
+h2 { margin-bottom: 15px; }
+
+#inicio { max-width: none; text-align: center; padding: 90px 20px;
+  background: linear-gradient(135deg, #bbf7d0, #fecaca); }
+
+footer { text-align: center; padding: 20px; background: #14532d; color: white; }
+
+.tarjetas { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+.tarjeta { background: white; border-radius: 15px; padding: 25px; text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1); transition: transform 0.2s; }
+.tarjeta:hover { transform: translateY(-6px); }
+.icono { font-size: 4rem; }
+
+form { display: grid; gap: 12px; max-width: 450px; }
+input, select, button { padding: 12px; font-size: 1rem; border-radius: 8px; border: 1px solid #a7c4ae; }
+button { background: #dc2626; color: white; border: none; cursor: pointer; }
+#respuesta { margin-top: 15px; font-weight: bold; }
