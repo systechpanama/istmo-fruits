@@ -1,0 +1,45 @@
+body { font-family: "Poppins", Arial, sans-serif; }
+section { padding: 70px 20px; }
+section h2 { font-size: 2rem; }
+
+/* Encabezado que se encoge al bajar */
+header { transition: padding 0.3s, box-shadow 0.3s; }
+header.compacto { padding-block: 7px; box-shadow: 0 6px 20px rgba(0,0,0,0.25); }
+nav a { position: relative; }
+nav a::after { content: ""; position: absolute; left: 0; bottom: -4px; height: 2px; width: 0;
+  background: #fde047; transition: width 0.3s; }
+nav a:hover::after { width: 100%; }
+
+/* Portada */
+#inicio { min-height: 80vh; display: flex; flex-direction: column; justify-content: center; align-items: center;
+  color: white; padding: 80px 20px;
+  background: linear-gradient(rgba(6,40,20,0.65), rgba(6,40,20,0.45)), #14532d url("img/portada.jpg") center / cover; }
+#inicio h1 { font-size: clamp(2rem, 5vw, 3.5rem); max-width: 800px; }
+#inicio > * { animation: subir 0.9s ease both; }
+#inicio p { animation-delay: 0.2s; }
+.botones { display: flex; flex-wrap: wrap; justify-content: center; gap: 15px; margin-top: 30px; animation-delay: 0.4s; }
+.boton { padding: 14px 28px; border-radius: 50px; text-decoration: none; font-weight: 600;
+  background: #dc2626; color: white; transition: transform 0.2s, box-shadow 0.2s; }
+.boton.claro { background: white; color: #14532d; }
+.boton:hover { transform: translateY(-3px); box-shadow: 0 8px 18px rgba(0,0,0,0.3); }
+
+/* Cifras */
+#cifras { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 20px; text-align: center; }
+.numero { display: block; font-size: 3rem; font-weight: 700; color: #dc2626; }
+.nota { grid-column: 1 / -1; font-size: 0.8rem; opacity: 0.7; }
+
+/* Tarjetas y fotos */
+.tarjeta { overflow: hidden; transition: transform 0.3s, box-shadow 0.3s; }
+.tarjeta:hover { transform: translateY(-10px); box-shadow: 0 16px 30px rgba(20,83,45,0.25); }
+.foto { transition: transform 0.5s; }
+.tarjeta:hover .foto { transform: scale(1.07); }
+
+/* Formulario y WhatsApp */
+input:focus, select:focus { outline: 3px solid #86efac; }
+form button { transition: transform 0.2s; }
+form button:hover { transform: scale(1.03); }
+.whatsapp { animation: latido 2s infinite; }
+
+@keyframes subir { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: none; } }
+@keyframes latido { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.08); } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }

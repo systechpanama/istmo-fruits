@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Istmo Fruits | Exportadora de frutas</title>
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="estilo-pro.css">
 </head>
 <body>
 
@@ -23,10 +25,21 @@
     </div>
   </header>
 
-  <section id="inicio">
-    <h1 data-i18n="titulo">Sandías y melones de Panamá para el mundo</h1>
-    <p data-i18n="subtitulo">Fruta fresca, seleccionada y empacada para exportación.</p>
-  </section>
+<section id="inicio">
+  <h1 data-i18n="titulo">Sandías y melones de Panamá para el mundo</h1>
+  <p data-i18n="subtitulo">Fruta fresca, seleccionada y empacada para exportación.</p>
+  <div class="botones">
+    <a class="boton" href="#contacto" data-i18n="cotizar">Pida su cotización</a>
+    <a class="boton claro" href="#productos" data-i18n="nuestros">Nuestros productos</a>
+  </div>
+</section>
+
+<section id="cifras">
+  <div><span class="numero" data-meta="120">120</span><span data-i18n="cifraHa">Hectáreas cultivadas</span></div>
+  <div><span class="numero" data-meta="15">15</span><span data-i18n="cifraPaises">Países de destino</span></div>
+  <div><span class="numero" data-meta="800">800</span><span data-i18n="cifraCont">Contenedores al año</span></div>
+  <p class="nota" data-i18n="cifraNota">Cifras de ejemplo de una empresa ficticia.</p>
+</section>
 
   <section id="productos">
     <h2 data-i18n="nuestros">Nuestros productos</h2>
@@ -77,5 +90,6 @@
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
   <script src="idiomas.js"></script>
   <script src="script.js"></script>
+  <script src="animaciones.js"></script>
 </body>
 </html>
