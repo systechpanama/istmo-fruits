@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Panel de galería</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="galeria.css">
+</head>
+<body>
+  <header>
+    <h2>Panel de galería</h2>
+    <nav><a href="index.html">Ver el sitio</a><a href="admin.html">Cotizaciones</a></nav>
+  </header>
+  <section>
+    <form id="login">
+      <input id="correo" type="email" placeholder="Correo" required>
+      <input id="clave" type="password" placeholder="Contraseña" required>
+      <button type="submit">Entrar</button>
+    </form>
+    <p id="aviso"></p>
+    <div id="panel" hidden>
+      <button type="button" id="salir">Cerrar sesión</button>
+      <h2 id="modo">Nueva publicación</h2>
+      <form id="post" class="ancho">
+        <label>Foto (JPG, PNG o WEBP, máximo 5 MB)</label>
+        <input id="foto" type="file" accept="image/jpeg,image/png,image/webp">
+      <input id="titulo_es" placeholder="Título (español)" maxlength="80" required>
+      <input id="corta_es" placeholder="Descripción corta (español)" maxlength="140" required>
+      <textarea id="larga_es" rows="4" placeholder="Descripción larga (español), opcional" maxlength="2000"></textarea>
+        <details><summary>Traducción al inglés (opcional)</summary>
+      <input id="titulo_en" placeholder="Título (inglés)" maxlength="80">
+      <input id="corta_en" placeholder="Descripción corta (inglés)" maxlength="140">
+      <textarea id="larga_en" rows="4" placeholder="Descripción larga (inglés), opcional" maxlength="2000"></textarea>
+        </details>
+        <details><summary>Traducción al francés (opcional)</summary>
+      <input id="titulo_fr" placeholder="Título (francés)" maxlength="80">
+      <input id="corta_fr" placeholder="Descripción corta (francés)" maxlength="140">
+      <textarea id="larga_fr" rows="4" placeholder="Descripción larga (francés), opcional" maxlength="2000"></textarea>
+        </details>
+        <label><input id="publicado" type="checkbox" checked> Visible en el sitio</label>
+        <button type="submit" id="guardar">Publicar</button>
+        <button type="button" id="cancelar" hidden>Cancelar edición</button>
+      </form>
+      <h2>Publicaciones</h2>
+      <div id="lista"></div>
+    </div>
+  </section>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+  <script src="config.js"></script>
+  <script src="admin-galeria.js"></script>
+</body>
+</html>

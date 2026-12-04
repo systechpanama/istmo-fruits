@@ -24,9 +24,10 @@ nav a:hover::after { width: 100%; }
 .boton:hover { transform: translateY(-3px); box-shadow: 0 8px 18px rgba(0,0,0,0.3); }
 
 /* Cifras */
-#cifras { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 20px; text-align: center; }
+#cifras { display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; text-align: center; }
+#cifras div { flex: 0 1 260px; }
 .numero { display: block; font-size: 3rem; font-weight: 700; color: #dc2626; }
-.nota { grid-column: 1 / -1; font-size: 0.8rem; opacity: 0.7; }
+.nota { width: 100%; font-size: 0.8rem; opacity: 0.7; }
 
 /* Tarjetas y fotos */
 .tarjeta { overflow: hidden; transition: transform 0.3s, box-shadow 0.3s; }

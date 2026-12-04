@@ -1,5 +1,5 @@
-const URL_PROYECTO = "https://inpckvrthyilhgbdfllm.supabase.co";
-const CLAVE = "sb_publishable_wszyTumZXjUtbOD9FEDn-A_WHk99D_w";
+const URL_PROYECTO = EMPRESA.supabaseUrl;
+const CLAVE = EMPRESA.supabaseClave;
 const db = supabase.createClient(URL_PROYECTO, CLAVE);
 
 const login = document.getElementById("login");

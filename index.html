@@ -4,9 +4,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Istmo Fruits | Exportadora de frutas</title>
+  <meta name="description" content="Sitio de demostración: exportadora de sandía, melón y piña de Panamá.">
+  <link rel="canonical" href="https://systechpanama.github.io/istmo-fruits/">
+  <meta property="og:title" content="Istmo Fruits | Exportadora de frutas">
+  <meta property="og:description" content="Sandías y melones de Panamá para el mundo.">
+  <meta property="og:image" content="https://systechpanama.github.io/istmo-fruits/img/portada.jpg">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap">
   <link rel="stylesheet" href="estilo-pro.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="galeria.css">
 </head>
 <body>
 
@@ -89,6 +96,18 @@
     </details>
   </section>
 
+<section id="galeria">
+  <h2 data-i18n="galTitulo">Galería</h2>
+  <div id="publicaciones"></div>
+</section>
+
+<section id="destinos-mapa">
+  <h2 data-i18n="mapaTitulo">Nuestros destinos</h2>
+  <div id="mapa"></div>
+  <div id="destinos"></div>
+  <small data-i18n="mapaNota">Rutas ilustrativas de ejemplo.</small>
+</section>
+
   <section id="contacto">
     <h2 data-i18n="cotizar">Pida su cotización</h2>
     <form id="formulario">
@@ -111,9 +130,14 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="config.js"></script>
   <script src="idiomas.js"></script>
   <script src="script.js"></script>
   <script src="animaciones.js"></script>
   <script src="extras.js"></script>
+  <script src="galeria.js"></script>
+  <script src="mapa.js"></script>
+  <script src="plantilla.js"></script>
 </body>
 </html>

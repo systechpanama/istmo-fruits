@@ -9,7 +9,7 @@ nav { display: flex; flex-wrap: wrap; gap: 15px; }
 nav a { color: white; text-decoration: none; }
 nav a:hover { color: #fde047; }
 .idiomas { display: flex; gap: 6px; }
-.idiomas button { padding: 6px 10px; font-size: 0.85rem; background: #fde047; color: #14532d; font-weight: bold; }
+.idiomas button { padding: 6px 10px; font-size: 0.85rem; background: #000000; color: #ffffff; font-weight: bold; }
 
 /* Secciones */
 section { padding: 50px 20px; max-width: 1000px; margin: auto; scroll-margin-top: 90px; }
@@ -43,4 +43,4 @@ table { width: 100%; border-collapse: collapse; background: white; }
 th, td { padding: 10px; border-bottom: 1px solid #cfe0d3; text-align: left; white-space: nowrap; }
 th { background: #14532d; color: white; }
 
-.idiomas button.activo { background: white; outline: 3px solid #dc2626; }
+.idiomas button.activo { background: rgb(255, 0, 0); outline: 3px solid #f80000; }
