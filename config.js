@@ -2,11 +2,11 @@
 const EMPRESA = {
   nombre: "Istmo Fruits",
   tituloPestana: "Istmo Fruits | Exportadora de frutas",
-  whatsapp: "507XXXXXXXX",
+  whatsapp: "50764627256",
   colorPrincipal: "#14532d",
   colorAcento: "#dc2626",
-  supabaseUrl: "PEGUE_SU_PROJECT_URL",
-  supabaseClave: "PEGUE_SU_PUBLISHABLE_KEY",
+  supabaseUrl: "https://inpckvrthyilhgbdfllm.supabase.co",
+  supabaseClave: "sb_publishable_wszyTumZXjUtbOD9FEDn-A_WHk99D_w",
   origen: { nombre: "Panamá", punto: [9.36, -79.9] },
   // Destinos de ejemplo: [latitud, longitud]
   destinos: [
