@@ -43,3 +43,16 @@ form button:hover { transform: scale(1.03); }
 @keyframes subir { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: none; } }
 @keyframes latido { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.08); } }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+
+.pestanas { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; }
+.pestanas button { background: white; color: #14532d; border: 2px solid #14532d; border-radius: 50px; }
+.pestanas button.activa { background: #14532d; color: white; }
+.meses { display: grid; grid-template-columns: repeat(auto-fit, minmax(65px, 1fr)); gap: 8px; }
+.meses div { padding: 18px 5px; text-align: center; border-radius: 10px; background: #e5e7eb; animation: subir 0.4s ease both; }
+.meses div.disponible { background: #16a34a; color: white; font-weight: 700; }
+.aviso-cal { margin-top: 12px; font-size: 0.85rem; }
+
+details { background: white; border-radius: 10px; padding: 16px 20px; margin-bottom: 12px; box-shadow: 0 3px 10px rgba(0,0,0,0.08); }
+summary { cursor: pointer; font-weight: 600; }
+details p { margin-top: 10px; }
+details[open] p { animation: subir 0.4s ease; }
