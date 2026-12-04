@@ -14,6 +14,7 @@
       <a href="#inicio" data-i18n="inicio">Inicio</a>
       <a href="#productos" data-i18n="productos">Productos</a>
       <a href="#contacto" data-i18n="contacto">Contacto</a>
+      <a href="#nosotros" data-i18n="menuNosotros">Nosotros</a>
     </nav>
     <div>
       <button type="button" onclick="cambiarIdioma('es')">ES</button>
@@ -31,21 +32,25 @@
     <h2 data-i18n="nuestros">Nuestros productos</h2>
     <div class="tarjetas">
       <article class="tarjeta">
-        <div class="icono">🍉</div>
-        <h3 data-i18n="sandia">Sandía</h3>
+        <img class="foto" src="img/sandia.jpg" alt="Sandía">        <h3 data-i18n="sandia">Sandía</h3>
         <p>Dulce, jugosa y de pulpa roja.</p>
       </article>
       <article class="tarjeta">
-        <div class="icono">🍈</div>
+      <img class="foto" src="img/melon.jpg" alt="Melón">
         <h3 data-i18n="melon">Melón</h3>
         <p>Aromático y de excelente sabor.</p>
       </article>
       <article class="tarjeta">
-        <div class="icono">🍍</div>
+      <img class="foto" src="img/pina.jpg" alt="Piña">
         <h3 data-i18n="pina">Piña</h3>
         <p>Fresca y con el punto justo de dulzor.</p>
       </article>
     </div>
+  </section>
+
+  <section id="nosotros">
+    <h2 data-i18n="menuNosotros">Nosotros</h2>
+    <p data-i18n="textoNosotros">Seleccionamos y empacamos fruta panameña para mercados internacionales.</p>
   </section>
 
   <section id="contacto">
@@ -66,6 +71,7 @@
 
   <footer>
     <p>Empresa ficticia. Sitio de demostración.</p>
+    <a class="whatsapp" href="https://wa.me/50764627256" target="_blank">WhatsApp</a>
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>

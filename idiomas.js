@@ -1,75 +1,90 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Istmo Fruits | Exportadora de frutas</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
+const textos = {
+  es: {
+    inicio: "Inicio",
+    productos: "Productos",
+    contacto: "Contacto",
+    titulo: "Sandías y melones de Panamá para el mundo",
+    subtitulo: "Fruta fresca, seleccionada y empacada para exportación.",
+    nuestros: "Nuestros productos",
+    sandia: "Sandía",
+    melon: "Melón",
+    pina: "Piña",
+    descSandia: "Dulce, jugosa y de pulpa roja.",
+    descMelon: "Aromático y de excelente sabor.",
+    descPina: "Fresca y con el punto justo de dulzor.",
+    cotizar: "Pida su cotización",
+    enviar: "Enviar",
+    nombre: "Nombre o empresa",
+    correo: "Correo",
+    cajas: "Cantidad de cajas",
+    gracias: "Gracias. Recibimos su solicitud.",
+    error: "No se pudo enviar. Intente de nuevo.",
+    menuNosotros: "Nosotros",
+    textoNosotros: "Seleccionamos y empacamos fruta panameña para mercados internacionales."
+  },
+  en: {
+    inicio: "Home",
+    productos: "Products",
+    contacto: "Contact",
+    titulo: "Watermelons and melons from Panama to the world",
+    subtitulo: "Fresh fruit, carefully selected and packed for export.",
+    nuestros: "Our products",
+    sandia: "Watermelon",
+    melon: "Melon",
+    pina: "Pineapple",
+    descSandia: "Sweet and juicy, with red flesh.",
+    descMelon: "Fragrant and full of flavor.",
+    descPina: "Fresh, with just the right sweetness.",
+    cotizar: "Request a quote",
+    enviar: "Send",
+    nombre: "Name or company",
+    correo: "Email",
+    cajas: "Number of boxes",
+    gracias: "Thank you. We received your request.",
+    error: "Could not send. Please try again.",
+    menuNosotros: "About us",
+    textoNosotros: "We select and pack Panamanian fruit for international markets."
+  },
+  fr: {
+    inicio: "Accueil",
+    productos: "Produits",
+    contacto: "Contact",
+    titulo: "Pastèques et melons du Panama pour le monde",
+    subtitulo: "Des fruits frais, sélectionnés et emballés pour l'exportation.",
+    nuestros: "Nos produits",
+    sandia: "Pastèque",
+    melon: "Melon",
+    pina: "Ananas",
+    descSandia: "Sucrée et juteuse, à la chair rouge.",
+    descMelon: "Parfumé et plein de saveur.",
+    descPina: "Fraîche et sucrée juste comme il faut.",
+    cotizar: "Demandez un devis",
+    enviar: "Envoyer",
+    nombre: "Nom ou entreprise",
+    correo: "E-mail",
+    cajas: "Nombre de caisses",
+    gracias: "Merci. Nous avons reçu votre demande.",
+    error: "Échec de l'envoi. Veuillez réessayer.",
+    menuNosotros: "À propos",
+    textoNosotros: "Nous sélectionnons et emballons des fruits panaméens pour les marchés internationaux."
+  }
+};
 
-  <header>
-    <h2>Istmo Fruits</h2>
-    <nav>
-      <a href="#inicio" data-i18n="inicio">Inicio</a>
-      <a href="#productos" data-i18n="productos">Productos</a>
-      <a href="#contacto" data-i18n="contacto">Contacto</a>
-    </nav>
-    <div class="idiomas">
-      <button type="button" onclick="cambiarIdioma('es')">ES</button>
-      <button type="button" onclick="cambiarIdioma('en')">EN</button>
-      <button type="button" onclick="cambiarIdioma('fr')">FR</button>
-    </div>
-  </header>
+let idioma = "es";
 
-  <section id="inicio">
-    <h1 data-i18n="titulo">Sandías y melones de Panamá para el mundo</h1>
-    <p data-i18n="subtitulo">Fruta fresca, seleccionada y empacada para exportación.</p>
-  </section>
+function cambiarIdioma(nuevo) {
+  idioma = nuevo;
+  document.documentElement.lang = nuevo;
 
-  <section id="productos">
-    <h2 data-i18n="nuestros">Nuestros productos</h2>
-    <div class="tarjetas">
-      <article class="tarjeta">
-        <div class="icono">🍉</div>
-        <h3 data-i18n="sandia">Sandía</h3>
-        <p data-i18n="descSandia">Dulce, jugosa y de pulpa roja.</p>
-      </article>
-      <article class="tarjeta">
-        <div class="icono">🍈</div>
-        <h3 data-i18n="melon">Melón</h3>
-        <p data-i18n="descMelon">Aromático y de excelente sabor.</p>
-      </article>
-      <article class="tarjeta">
-        <div class="icono">🍍</div>
-        <h3 data-i18n="pina">Piña</h3>
-        <p data-i18n="descPina">Fresca y con el punto justo de dulzor.</p>
-      </article>
-    </div>
-  </section>
+  // Cambia los textos
+  document.querySelectorAll("[data-i18n]").forEach(function (el) {
+    el.textContent = textos[nuevo][el.dataset.i18n];
+  });
 
-  <section id="contacto">
-    <h2 data-i18n="cotizar">Pida su cotización</h2>
-    <form id="formulario">
-      <input id="nombre" data-ph="nombre" placeholder="Nombre o empresa" maxlength="80" required>
-      <input id="correo" type="email" data-ph="correo" placeholder="Correo" maxlength="100" required>
-      <select id="fruta">
-        <option value="sandia" data-i18n="sandia">Sandía</option>
-        <option value="melon" data-i18n="melon">Melón</option>
-        <option value="pina" data-i18n="pina">Piña</option>
-      </select>
-      <input id="cajas" type="number" min="1" step="1" data-ph="cajas" placeholder="Cantidad de cajas" required>
-      <button type="submit" data-i18n="enviar">Enviar</button>
-    </form>
-    <p id="respuesta"></p>
-  </section>
+  // Cambia el texto gris de las casillas
+  document.querySelectorAll("[data-ph]").forEach(function (el) {
+    el.placeholder = textos[nuevo][el.dataset.ph];
+  });
 
-  <footer>
-    <p>Empresa ficticia. Sitio de demostración.</p>
-  </footer>
-
-  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
-  <script src="idiomas.js"></script>
-  <script src="script.js"></script>
-</body>
-</html>
+  document.getElementById("respuesta").textContent = "";
+}
