@@ -42,3 +42,5 @@ footer { text-align: center; padding: 20px; background: #14532d; color: white; }
 table { width: 100%; border-collapse: collapse; background: white; }
 th, td { padding: 10px; border-bottom: 1px solid #cfe0d3; text-align: left; white-space: nowrap; }
 th { background: #14532d; color: white; }
+
+.idiomas button.activo { background: white; outline: 3px solid #dc2626; }

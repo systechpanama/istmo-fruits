@@ -75,6 +75,9 @@ let idioma = "es";
 function cambiarIdioma(nuevo) {
   idioma = nuevo;
   document.documentElement.lang = nuevo;
+  document.querySelectorAll("[data-lang]").forEach(function (boton) {
+    boton.classList.toggle("activo", boton.dataset.lang === nuevo);
+  });
 
   // Cambia los textos
   document.querySelectorAll("[data-i18n]").forEach(function (el) {
@@ -88,3 +91,27 @@ function cambiarIdioma(nuevo) {
 
   document.getElementById("respuesta").textContent = "";
 }
+
+// Decide qué idioma mostrar al abrir la página
+function detectarIdioma() {
+  // 1. ¿El visitante ya eligió uno antes?
+  const guardado = localStorage.getItem("idioma");
+  if (textos[guardado]) return guardado;
+
+  // 2. Si no, revisa los idiomas de su navegador
+  for (const lengua of navigator.languages) {
+    const codigo = lengua.slice(0, 2); // "es-PA" se convierte en "es"
+    if (textos[codigo]) return codigo;
+  }
+
+  // 3. Si no tenemos su idioma, muestra inglés
+  return "en";
+}
+
+// Se usa cuando el visitante pulsa un botón
+function elegirIdioma(nuevo) {
+  localStorage.setItem("idioma", nuevo);
+  cambiarIdioma(nuevo);
+}
+
+cambiarIdioma(detectarIdioma());
