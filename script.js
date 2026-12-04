@@ -1,6 +1,6 @@
 // Pegue aquí sus datos de Supabase, entre las comillas
-const URL_PROYECTO = "PEGUE_SU_PROJECT_URL";
-const CLAVE = "PEGUE_SU_PUBLISHABLE_KEY";
+const URL_PROYECTO = "https://inpckvrthyilhgbdfllm.supabase.co";
+const CLAVE = "sb_publishable_wszyTumZXjUtbOD9FEDn-A_WHk99D_w";
 
 // Solo se conecta si ya pegó una dirección válida
 let db = null;

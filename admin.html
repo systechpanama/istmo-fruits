@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel | Istmo Fruits</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h2>Panel de cotizaciones</h2>
+    <nav><a href="index.html">Volver al sitio</a></nav>
+  </header>
+
+  <section>
+    <form id="login">
+      <input id="correo" type="email" placeholder="Correo" required>
+      <input id="clave" type="password" placeholder="Contraseña" required>
+      <button type="submit">Entrar</button>
+    </form>
+
+    <p id="aviso"></p>
+
+    <div id="panel" hidden>
+      <button type="button" id="salir">Cerrar sesión</button>
+      <div class="tabla">
+        <table>
+          <thead>
+            <tr><th>Fecha</th><th>Nombre</th><th>Correo</th><th>Fruta</th><th>Cajas</th><th>Idioma</th></tr>
+          </thead>
+          <tbody id="filas"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>
